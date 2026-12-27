@@ -1,0 +1,1 @@
+# Amaliy-topshiriq-Hodisalar-jadvalini-bo-lish-va-arxivlash-strategiyasi
